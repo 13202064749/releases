@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "notes": "",
-  "pub_date": "2026-07-21T18:31:25Z",
+  "pub_date": "2026-11-26T08:55:19Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/13202064749/releases/releases/download/docker-assistant-v0.2.0/Docker-Assistant_0.2.0_x64-setup.nsis.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd1B1TXE4ZEgzRUg0LzRwaGQ0QUpiZ2xqNlRtakE3RC96NGs1eEhEWEQzaDFGWWM3OEFDQ25vWjE1K245Q3lIZGptclZjR2J1Z2RHaG5FUVYreWFqd0J1d3dTb0lOWHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NjU4NjcyCWZpbGU6RG9ja2VyIEFzc2lzdGFudF8wLjIuMF94NjQtc2V0dXAubnNpcy56aXAKbmRpNVIzeGtndzg3YVQvYXFSdjAvR0tUWXJjWEVBWCtJMTlyWk5WUUNkNW1BVFBxRUwyQm5Bcy9oTWlsR1pCUE5EUGdyWDNBOVBMMk9KZ1k3R0lKREE9PQo="
+      "url": "https://github.com/13202064749/releases/releases/download/docker-assistant-v0.3.0/Docker-Assistant_0.3.0_x64-setup.nsis.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd1B1TXE4ZEgzRVBIMnI5VGgySnY0MEpvanJxMGU0VUJydS9FT3pxRGNBNWxaTC83RE1yMzBPOHAvUlhBdGFEVDhjdEpLcjNIc3EvQ0hUdWZIYlVrMS83c1g0TmFxelFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgzMzEwCWZpbGU6RG9ja2VyIEFzc2lzdGFudF8wLjMuMF94NjQtc2V0dXAubnNpcy56aXAKWGdSMFZWNWhWdmFVaFMrK3FqWUlET0hUWGxVK0tVb05UZktMTldWV1djN3hlS2JLTytQdUV2b2RoR2UwRXFUVjdRdXZOcmJudFJqNnhCcTRUeHU0QkE9PQo="
     }
   }
 }
