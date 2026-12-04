@@ -1,11 +1,11 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "notes": "",
-  "pub_date": "2026-12-04T07:31:17Z",
+  "pub_date": "2026-12-04T08:59:25Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/13202064749/releases/releases/download/rabbitmq-assistant-v0.15.0/RabbitMQ-Assistant_0.15.0_x64-setup.nsis.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMlhaejVrU0RjVFR1OXRyR3AwRTR5azArckp4ZWVwZ0dyckQxT25ndjZ0Rlk0OThJdXRHaUdFbDJoODZpbTBYaG9Zd1lIcDFzV3VIUVlIcGFVUGorZUc3OUljSzF2NUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NDcwCWZpbGU6UmFiYml0TVEgQXNzaXN0YW50XzAuMTUuMF94NjQtc2V0dXAubnNpcy56aXAKN2ZJckcrenJZczhoTDZQNE94emtEcnZRU0pIWWs3SmFRMjc1OVF2aklidERhOHhUbmJJdlBCNjR1N2tkZ2NKczdiQzlaZ3RnMExKbmpYOExGL3A2Qmc9PQo="
+      "url": "https://github.com/13202064749/releases/releases/download/rabbitmq-assistant-v0.16.0/RabbitMQ-Assistant_0.16.0_x64-setup.nsis.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMlhaejVrU0RjVGFxZzRTaisrcEdoY2dTKzF5WlVnRldyUzR6R0pheGNFQzc0TDVyYnZuQVVDWUZQemhLMG55c1NDZ2dVK0pNMkh6QVVMc1FMMzR0MktEaUsvYlV2THc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc0NzU3CWZpbGU6UmFiYml0TVEgQXNzaXN0YW50XzAuMTYuMF94NjQtc2V0dXAubnNpcy56aXAKcDlrdEJoYmJYUnp3U0EyZ1JWeHJrK1NVc1U4eWw0SGFqTEM1cGVDV2NGSmVHTUpJamtpUHFYN1FWTUg0eFpZTk5yK2UzeVA1K1Jad0g2amxFYnJLRGc9PQo="
     }
   }
 }
